@@ -6,7 +6,7 @@ vim.keymap.set("n", "<leader>vs", function()
 end)
 
 vim.keymap.set("n", "<leader>ee", function()
-	vim.cmd("NvimTree")
+	vim.cmd("NvimTreeOpen")
 end)
 
 vim.keymap.set("n", "<leader>et", function()
